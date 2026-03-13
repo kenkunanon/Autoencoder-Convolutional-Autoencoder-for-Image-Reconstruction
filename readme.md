@@ -1,0 +1,2 @@
+Project Overview
+โปรเจกต์นี้เป็นการศึกษาและเปรียบเทียบประสิทธิภาพระหว่างโมเดล Autoencoder (AE) แบบดั้งเดิม และ Convolutional Autoencoder (CAE) ในงานบีบอัดและคืนรูปภาพ (Image Reconstruction) โดยใช้ชุดข้อมูลภาพสีขนาด 112x112 พิกเซล
